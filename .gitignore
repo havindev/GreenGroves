@@ -1,0 +1,67 @@
+# Dependencies
+**/node_modules/
+**/vendor/
+
+# Environment variables
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Build outputs
+**/dist/
+**/build/
+**/public/hot
+**/public/storage
+
+# Laravel specific
+**/storage/*.key
+**/storage/logs/
+**/storage/framework/cache/
+**/storage/framework/sessions/
+**/storage/framework/testing/
+**/storage/framework/views/
+bootstrap/cache/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Testing
+**/.phpunit.result.cache
+**/coverage/
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Lock files (keep composer.lock and package-lock.json)
+# yarn.lock
+
+# Docker
+**/.dockerignore
+
+# Personal/Sensitive files
+*.docx
+*.xlsx
+*.pptx
+*.pdf
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.gif
+Image Database.png
+Green Groves.mp4
+eProject_*.xlsx
+C2410L_*.docx
+PowerPoint_*.pptx
+
