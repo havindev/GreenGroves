@@ -1621,7 +1621,7 @@ INSERT INTO `staff_members` (`id`, `name`, `role`, `short_bio`, `avatar`, `avata
 (3, 'Hung Huynh Nguyen', 'Developer', 'A dedicated developer who contributed significantly to the project’s success.', 'https://res.cloudinary.com/ddjyzgflp/image/upload/v1760083927/featured-images/ifrr7kdtvk4cymoxluee.png', 'featured-images/ifrr7kdtvk4cymoxluee', 3, 1, '2025-10-09 18:15:20', '2025-10-19 14:01:49'),
 (7, 'Khang Ngo Phuc', 'Content Manager', 'A detail-oriented content manager skilled in organizing and maintaining consistent content.', 'https://res.cloudinary.com/ddjyzgflp/image/upload/v1760864941/featured-images/ylbkftuqbttcydouotn0.jpg', 'featured-images/ylbkftuqbttcydouotn0', 2, 1, '2025-10-19 09:08:46', '2025-10-19 09:23:12'),
 (8, 'Tai Nguyen Duc Anh', 'Frontend', 'A frontend developer passionate about crafting responsive and intuitive user interfaces.', 'https://res.cloudinary.com/ddjyzgflp/image/upload/v1760865146/featured-images/e1knolaxpjye1onezseh.jpg', 'featured-images/e1knolaxpjye1onezseh', 4, 1, '2025-10-19 09:09:13', '2025-10-19 09:23:12'),
-(9, 'Bao Ngoc Vuong Gia', 'Frontend', 'A creative frontend developer with a strong sense of design and user experience.', 'https://res.cloudinary.com/ddjyzgflp/image/upload/v1760865053/featured-images/nayr5m28bitzjilow10b.jpg', 'featured-images/nayr5m28bitzjilow10b', 5, 1, '2025-10-19 09:10:39', '2025-10-19 09:23:12');
+(9, 'Bao Vuong Ngoc Gia', 'Frontend', 'A creative frontend developer with a strong sense of design and user experience.', 'https://res.cloudinary.com/ddjyzgflp/image/upload/v1760865053/featured-images/nayr5m28bitzjilow10b.jpg', 'featured-images/nayr5m28bitzjilow10b', 5, 1, '2025-10-19 09:10:39', '2025-10-19 09:23:12');
 
 -- --------------------------------------------------------
 
